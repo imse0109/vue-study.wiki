@@ -1,8 +1,10 @@
 ### vue 설치
 `npm install vue-cli -g`
 
+***
+
 ### vue 설정
-`? Project name vue-study`
+`? Project name vue-study`<br>
 `? Project description A Vue.js project`
 `? Author sclim <imse0109@naver.com>`
 `? Vue build standalone`
