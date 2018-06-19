@@ -4,7 +4,7 @@
 ***
 
 ### vue 설정
-`? Project name _vue-study_`<br>
+`? Project name vue-study`<br>
 `? Project description A Vue.js project`<br>
 `? Author sclim <imse0109@naver.com>`<br>
 `? Vue build standalone`<br>
