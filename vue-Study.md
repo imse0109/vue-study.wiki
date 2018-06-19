@@ -16,3 +16,8 @@
 
 ***
 
+### vue 시작
+`cd vue-study`
+`npm run dev`
+
+***
