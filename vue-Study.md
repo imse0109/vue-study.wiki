@@ -1,2 +1,2 @@
-# vue 설치
-**npm install vue-cli -g**
+### vue 설치
+`npm install vue-cli -g`
